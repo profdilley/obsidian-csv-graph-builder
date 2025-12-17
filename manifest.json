@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "csv-graph-builder",
+	"name": "CSV Graph Builder",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Import CSV files and create interconnected notes with wikilinks and YAML frontmatter using customizable templates.",
+	"author": "Community Plugin",
+	"authorUrl": "",
 	"isDesktopOnly": false
 }

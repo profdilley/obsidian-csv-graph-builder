@@ -1,0 +1,10 @@
+{
+	"id": "csv-graph-builder",
+	"name": "CSV Graph Builder",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Import CSV files and create interconnected notes with wikilinks and YAML frontmatter using customizable templates.",
+	"author": "Community Plugin",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,305 @@
+{
+  "templates": [
+    {
+      "name": "My First Template",
+      "titleColumn": "Name",
+      "columns": [
+        {
+          "csvColumn": "Company",
+          "yamlKey": "Company",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Department",
+          "yamlKey": "Department",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Email",
+          "yamlKey": "Email",
+          "createWikilink": false,
+          "includeInBody": false
+        }
+      ],
+      "destinationFolder": "",
+      "id": "template_1765886031332_nvye5wge3",
+      "createdAt": 1765886031332,
+      "updatedAt": 1765886031332
+    },
+    {
+      "name": "My Second Template",
+      "titleColumn": "Name",
+      "columns": [
+        {
+          "csvColumn": "Organization",
+          "yamlKey": "Organization",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Role",
+          "yamlKey": "Role",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Reports To",
+          "yamlKey": "Reports_To",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Location",
+          "yamlKey": "Location",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Skills",
+          "yamlKey": "Skills",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Email",
+          "yamlKey": "Email",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "LinkedIn",
+          "yamlKey": "LinkedIn",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Notes",
+          "yamlKey": "Notes",
+          "createWikilink": false,
+          "includeInBody": true
+        }
+      ],
+      "destinationFolder": "",
+      "id": "template_1765886494376_uqcqwovni",
+      "createdAt": 1765886494376,
+      "updatedAt": 1765886494376
+    },
+    {
+      "name": "Third Template",
+      "titleColumn": "Key People",
+      "columns": [
+        {
+          "csvColumn": "Type",
+          "yamlKey": "Type",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Parent Company",
+          "yamlKey": "Parent_Company",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Headquarters",
+          "yamlKey": "Headquarters",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Industry",
+          "yamlKey": "Industry",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Key People",
+          "yamlKey": "Key_People",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Partners",
+          "yamlKey": "Partners",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Competitors",
+          "yamlKey": "Competitors",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Founded",
+          "yamlKey": "Founded",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Employees",
+          "yamlKey": "Employees",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Funding Status",
+          "yamlKey": "Funding_Status",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Notes",
+          "yamlKey": "Notes",
+          "createWikilink": false,
+          "includeInBody": true
+        }
+      ],
+      "destinationFolder": "",
+      "id": "template_1765889991303_m8bd0y6m5",
+      "createdAt": 1765889991303,
+      "updatedAt": 1765889991303
+    },
+    {
+      "name": "Fourth",
+      "titleColumn": "Name",
+      "columns": [
+        {
+          "csvColumn": "Organization",
+          "yamlKey": "Organization",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Role",
+          "yamlKey": "Role",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Reports To",
+          "yamlKey": "Reports_To",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Location",
+          "yamlKey": "Location",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Skills",
+          "yamlKey": "Skills",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Email",
+          "yamlKey": "Email",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "LinkedIn",
+          "yamlKey": "LinkedIn",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Notes",
+          "yamlKey": "Notes",
+          "createWikilink": false,
+          "includeInBody": true
+        }
+      ],
+      "destinationFolder": "",
+      "id": "template_1765890189574_iqdj824r4",
+      "createdAt": 1765890189574,
+      "updatedAt": 1765890189574
+    },
+    {
+      "name": "Fifth",
+      "titleColumn": "Organization",
+      "columns": [
+        {
+          "csvColumn": "Type",
+          "yamlKey": "Type",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Parent Company",
+          "yamlKey": "Parent_Company",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Headquarters",
+          "yamlKey": "Headquarters",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Industry",
+          "yamlKey": "Industry",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Key People",
+          "yamlKey": "Key_People",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Partners",
+          "yamlKey": "Partners",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Competitors",
+          "yamlKey": "Competitors",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Founded",
+          "yamlKey": "Founded",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Employees",
+          "yamlKey": "Employees",
+          "createWikilink": true,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Funding Status",
+          "yamlKey": "Funding_Status",
+          "createWikilink": false,
+          "includeInBody": true
+        },
+        {
+          "csvColumn": "Notes",
+          "yamlKey": "Notes",
+          "createWikilink": false,
+          "includeInBody": true
+        }
+      ],
+      "destinationFolder": "",
+      "id": "template_1765890262071_iwjkos1g4",
+      "createdAt": 1765890262071,
+      "updatedAt": 1765890262071
+    }
+  ],
+  "defaultFolder": "",
+  "wikilinkFormat": "brackets",
+  "showPreviews": true,
+  "maxPreviewRows": 3,
+  "lastUsedTemplateId": "template_1765890262071_iwjkos1g4"
+}
